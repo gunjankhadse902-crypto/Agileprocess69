@@ -1,0 +1,19 @@
+Us1: member Registration
+  given : User is on the registration page .
+  when :User enters valid details.
+  then:system creates a new member account.
+  
+Us2: member login
+   given : User is on the registration account.
+   when: Member enters correct login details.
+   then:system logs in successfully.
+   
+Us3: view membership plans 
+    given: member is logged in.
+    when:member opens the plans page.
+    then:system displays available membership plan.
+    
+    
+  
+  
+  
